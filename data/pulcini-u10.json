@@ -6,7 +6,7 @@
   "season": "2026/2027",
   "phase": "Andata",
   "team": "ALTO GARDA",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-16",
   "fixtures": [
     {
       "id": 10868453,
@@ -87,54 +87,6 @@
       "isPlayed": false,
       "resultState": 0,
       "variation": "confirmed"
-    },
-    {
-      "id": 10868478,
-      "giornata": 6,
-      "date": "2026-11-07",
-      "time": "15:00",
-      "home": "ACCADEMIA VALSABBIA",
-      "away": "ALTO GARDA",
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "field": "C.S.COMUNALE  (E.A)",
-      "fieldAddress": "VIA SANDRO PERTINI, SABBIO CHIESE (BS)",
-      "isRest": false,
-      "isPlayed": false,
-      "resultState": 0,
-      "variation": null
-    },
-    {
-      "id": 10868480,
-      "giornata": 7,
-      "date": "2026-11-14",
-      "time": "15:00",
-      "home": "ALTO GARDA",
-      "away": "FOOTBALL CLUB BEDIZZOLE",
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "field": "CAMPO \"U.LOCATELLI\" AZZ.ITALIA",
-      "fieldAddress": "VIA RELIGIONE,35, TOSCOLANO MADERNO (BS)",
-      "isRest": false,
-      "isPlayed": false,
-      "resultState": 0,
-      "variation": null
-    },
-    {
-      "id": 10868489,
-      "giornata": 8,
-      "date": "2026-11-21",
-      "time": "15:00",
-      "home": "ALTO GARDA",
-      "away": "USO NUVOLENTO",
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "field": "CAMPO \"U.LOCATELLI\" AZZ.ITALIA",
-      "fieldAddress": "VIA RELIGIONE,35, TOSCOLANO MADERNO (BS)",
-      "isRest": false,
-      "isPlayed": false,
-      "resultState": 0,
-      "variation": null
     },
     {
       "id": 10868490,
